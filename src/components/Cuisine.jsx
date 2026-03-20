@@ -1,16 +1,16 @@
 import React from "react";
-import { Globe, Key } from "lucide-react";
+import { Globe } from "lucide-react";
 import { Link } from "react-router-dom";
+
 const Cuisine = ({ filterByArea }) => {
   const featureAreas = [
-    "America",
+    "American",
     "British",
     "Canadian",
-    "India",
+    "Indian",
     "Italian",
     "Mexican",
     "Russian",
-    "Thali",
   ];
   return (
     <>
